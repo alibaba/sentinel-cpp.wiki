@@ -4,7 +4,7 @@
 
 # What Is Sentinel?
 
-As distributed systems are becoming increasingly popular, the reliability between services is becoming more important than ever before. Sentinel is a powerful flow control middleware that takes "flow" as the breakthrough point and covers multiple fields including flow control, concurrency limiting, circuit breaking, and adaptive system protection to guarantee the reliability of microservices.
+As distributed systems are becoming increasingly popular, the reliability between services is becoming more important than ever before. [Sentinel](https://github.com/alibaba/Sentinel) is a powerful flow control middleware that takes "flow" as the breakthrough point and covers multiple fields including flow control, concurrency limiting, circuit breaking, and adaptive system protection to guarantee the reliability of microservices.
 
 ## History of Sentinel
 
