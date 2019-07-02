@@ -1,3 +1,19 @@
+## Initialization
+
+```cpp
+void InitSentinel() {
+  // The Logger should be initialized at first.
+  Sentinel::Log::Logger::InitDefaultLogger();
+
+  // Initialize the HTTP command server.
+  Sentinel::Transport::HttpCommandCenterInitTarget command_center_init;
+  command_center_init.Initialize();
+  // Initialize the metric log task.
+  Sentinel::Log::MetricLogTask metric_log_task;
+  metric_log_task.Initialize();
+}
+```
+
 ## Define Resources
 
 ```cpp
@@ -43,19 +59,4 @@ void LoadRules() {
 SomeDataSource<std::vector<Sentinel::Flow::FlowRule>> ds(args...);
 ds.Init();
 Sentinel::Flow::FlowRuleManager::GetInstance().RegisterToProperty(ds.GetProperty());
-```
-
-## Initialization
-
-```cpp
-void InitSentinel() {
-  // Initialize for Sentinel.
-  // The RecordLog should be initialized at first.
-  Sentinel::Log::Logger::InitDefaultLogger();
-
-  Sentinel::Transport::HttpCommandCenterInitTarget command_center_init;
-  command_center_init.Initialize();
-  Sentinel::Log::MetricLogTask metric_log_task;
-  metric_log_task.Initialize();
-}
 ```
